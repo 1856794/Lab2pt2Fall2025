@@ -1,0 +1,8 @@
+Enter your first name: 
+Robert
+Enter your middle name: 
+Diego
+Enter your last name: 
+Padilla
+Your name is: Robert Diego Padilla
+Your initials are: RDP

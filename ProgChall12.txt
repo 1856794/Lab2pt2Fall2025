@@ -1,0 +1,6 @@
+Enter a city: 
+San Francisco
+The city entered has: 13 chars
+In upper case: SAN FRANCISCO
+In lower case: san francisco
+First character: S
